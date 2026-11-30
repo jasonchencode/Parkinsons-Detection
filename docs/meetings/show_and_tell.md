@@ -8,8 +8,6 @@ learned or found interesting that's related to the tasks you've been working on!
 - 2 minutes max
 - Expect questions from the rest of the team afterwards
 - Can be in any format (slides, a quick screen share, a song (?))
-- Don't spend too much time preparing for this!
 
-
-
+Don't spend too much time preparing for this!
 
