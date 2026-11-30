@@ -6,7 +6,6 @@ learned or found interesting that's related to the tasks you've been working on!
 
 ## Guidelines
 - 2 minutes max
-- EVERYONE has to present! (yes, even the PMs)
 - Expect questions from the rest of the team afterwards
 - Can be in any format (slides, a quick screen share, a song (?))
 
